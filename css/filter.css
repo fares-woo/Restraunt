@@ -1,0 +1,22 @@
+#filter {
+    display: flex;
+    align-items: center;
+    margin: 88px 16px 24px;
+    gap: 8px;
+}
+#filter .filterItem {
+    color: var(--primary-color);
+    background: var(--transparent);
+    padding: 8px 16px;
+    border: 1px solid var(--tertiary-border-color);
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#filter .filterItem:hover,
+#filter .filterItem.active {
+    color: var(--tertiary-color);
+    background-color: var(--tertiary-background);
+    border-color: var(--primary-border-color);
+}
