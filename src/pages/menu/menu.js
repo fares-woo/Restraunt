@@ -95,7 +95,7 @@ foods.forEach((food) => {
 
     const image = document.createElement("img");
     image.className = "menu-image";
-    image.src = "gallery/photo/burger.jpg";
+    image.src = "../../assets/burger.jpg";
     image.alt = `${food.title} preview`;
     image.loading = "lazy";
 

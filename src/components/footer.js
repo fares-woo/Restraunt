@@ -1,9 +1,12 @@
 const footer = document.getElementById("footer");
+const homeHref = window.location.pathname.includes("/src/pages/")
+    ? "../../../index.html"
+    : "index.html";
 
 footer.innerHTML = `
     <div class="footer-main">
         <section class="footer-brand" aria-label="Restaurant information">
-            <a class="footer-logo" href="index.html">Restaurant</a>
+            <a class="footer-logo" href="${homeHref}">Restaurant</a>
             <p>Good food, warm moments, and flavors worth coming back for.</p>
         </section>
 
@@ -29,8 +32,8 @@ footer.innerHTML = `
         <nav class="footer-column" aria-label="Footer navigation">
             <h2>Explore</h2>
             <ul class="footer-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#categories">Menu</a></li>
+                <li><a href="${homeHref}">Home</a></li>
+                <li><a href="${homeHref}#categories">Menu</a></li>
                 <li><a href="#footer-contact">Contact</a></li>
             </ul>
         </nav>
@@ -59,6 +62,6 @@ footer.innerHTML = `
 
     <div class="footer-bottom">
         <p>&copy; ${new Date().getFullYear()} Restaurant. All rights reserved.</p>
-        <a href="index.html">Back to home <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        <a href="${homeHref}">Back to home <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
     </div>
 `;

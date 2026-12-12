@@ -18,18 +18,23 @@ header.innerHTML = `
 `;
 
 const list = ["home", "menu", "about", "contact"];
+const isNestedPage = window.location.pathname.includes("/src/pages/");
+const homeHref = isNestedPage ? "../../../index.html" : "index.html";
+const currentPage = isNestedPage
+    ? window.location.pathname.split("/").slice(-2, -1)[0]
+    : "home";
 
 list.forEach((item) => {
     const li = document.createElement("li");
     const link = document.createElement("a");
-    link.href = `${item}.html`;
+    link.href = item === "home"
+        ? homeHref
+        : isNestedPage
+            ? `../${item}/${item}.html`
+            : `src/pages/${item}/${item}.html`;
     link.textContent = item.charAt(0).toUpperCase() + item.slice(1);
-    if (item === "home") {
-        link.href = "index.html";
+    if (item === currentPage) {
         link.classList.add("active");
-    } else if (window.location.pathname.includes(item)) {
-        link.classList.add("active");
-        document.getElementById("navList").querySelector('a[href="index.html"]').classList.remove("active");
     }
     li.appendChild(link);
     document.getElementById("navList").appendChild(li);

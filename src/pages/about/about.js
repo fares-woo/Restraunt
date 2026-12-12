@@ -10,13 +10,13 @@ about.innerHTML = `
                 we make honest, comforting food with fresh ingredients and plenty
                 of care.
             </p>
-            <a class="about-button" href="index.html#categories">
+            <a class="about-button" href="../../../index.html#categories">
                 Explore our menu
                 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
         </div>
         <figure class="about-hero-image">
-            <img src="gallery/photo/burger.jpg" alt="A freshly prepared restaurant burger" />
+            <img src="../../assets/burger.jpg" alt="A freshly prepared restaurant burger" />
             <figcaption>Made fresh. Served with care.</figcaption>
         </figure>
     </section>
