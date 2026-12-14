@@ -177,7 +177,7 @@
     font-size: 20px;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 850px) {
     .about-hero,
     .about-story,
     .about-values {

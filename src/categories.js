@@ -60,10 +60,10 @@ foods.forEach((food) => {
     description.className = "description";
     description.textContent = food.description;
 
-    const orderButton = document.createElement("button");
+    const orderButton = document.createElement("a");
     orderButton.className = "order-button";
-    orderButton.type = "button";
-    orderButton.textContent = "Order Now";
+    orderButton.href = "src/pages/menu/menu.html";
+    orderButton.textContent = "Explore Menu";
 
     content.append(title, description, orderButton);
     article.append(image, content);

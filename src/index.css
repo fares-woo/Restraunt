@@ -1,6 +1,7 @@
 .hero {
-    height: 100vh;
-    padding: 0 16px;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 90px 24px 48px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -11,7 +12,7 @@
     color: var(--primary-color);
     max-width: 700px;
     text-transform: uppercase;
-    font-size: 64px;
+    font-size: clamp(42px, 6vw, 64px);
     line-height: 1.0;
     letter-spacing: -0.050em;
 }
@@ -20,4 +21,20 @@
     max-width: 600px;
     font-size: 16px;
     line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 82vh;
+        min-height: 82svh;
+        padding: 96px 20px 48px;
+        gap: 18px;
+    }
+    .hero h1 {
+        font-size: clamp(38px, 12vw, 56px);
+        letter-spacing: -0.04em;
+    }
+    .hero p {
+        font-size: 15px;
+    }
 }

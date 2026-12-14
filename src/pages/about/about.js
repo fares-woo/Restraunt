@@ -10,7 +10,7 @@ about.innerHTML = `
                 we make honest, comforting food with fresh ingredients and plenty
                 of care.
             </p>
-            <a class="about-button" href="../../../index.html#categories">
+            <a class="about-button" href="../menu/menu.html">
                 Explore our menu
                 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>

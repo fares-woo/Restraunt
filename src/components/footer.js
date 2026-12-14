@@ -1,7 +1,15 @@
+(() => {
 const footer = document.getElementById("footer");
-const homeHref = window.location.pathname.includes("/src/pages/")
+const isNestedPage = window.location.pathname.includes("/src/pages/");
+const homeHref = isNestedPage
     ? "../../../index.html"
     : "index.html";
+const menuHref = isNestedPage
+    ? "../menu/menu.html"
+    : "src/pages/menu/menu.html";
+const contactHref = isNestedPage
+    ? "../contact/contact.html"
+    : "src/pages/contact/contact.html";
 
 footer.innerHTML = `
     <div class="footer-main">
@@ -33,8 +41,8 @@ footer.innerHTML = `
             <h2>Explore</h2>
             <ul class="footer-links">
                 <li><a href="${homeHref}">Home</a></li>
-                <li><a href="${homeHref}#categories">Menu</a></li>
-                <li><a href="#footer-contact">Contact</a></li>
+                <li><a href="${menuHref}">Menu</a></li>
+                <li><a href="${contactHref}">Contact</a></li>
             </ul>
         </nav>
 
@@ -65,3 +73,4 @@ footer.innerHTML = `
         <a href="${homeHref}">Back to home <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
     </div>
 `;
+})();

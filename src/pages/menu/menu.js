@@ -114,6 +114,9 @@ foods.forEach((food) => {
     orderButton.className = "order-button";
     orderButton.type = "button";
     orderButton.textContent = "Order Now";
+    orderButton.addEventListener("click", () => {
+        window.dispatchEvent(new CustomEvent("cart:add", { detail: food }));
+    });
 
     content.append(title, description, orderButton);
     article.append(image, content);

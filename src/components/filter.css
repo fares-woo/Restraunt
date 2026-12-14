@@ -20,3 +20,14 @@
     background-color: var(--tertiary-background);
     border-color: var(--primary-border-color);
 }
+
+@media (max-width: 520px) {
+    #filter {
+        flex-wrap: wrap;
+        margin: 82px 12px 20px;
+    }
+    #filter .filterItem {
+        min-height: 40px;
+        padding: 8px 14px;
+    }
+}
